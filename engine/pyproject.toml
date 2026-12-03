@@ -11,7 +11,7 @@ dependencies = [
     "Pillow==13.0.0",
     "pypdfium2==5.15.2",
     "pypdf==7.1.1",
-    "packaging==26.3",
+    "packaging==26.4",
 ]
 
 [project.optional-dependencies]
